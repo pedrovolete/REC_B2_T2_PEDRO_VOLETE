@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cadastro de Produtos - Pedro Volete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Produtos no MYSQL do Pedro Volete</h1>
+    <img src="./images/Captura de tela de 2025-08-29 09-03-21.png" alt="Foto do Pedro" class="foto">
+
+    <!-- formulário -->
+    <form action="/add" method="POST">
+      <input type="text" name="nome" placeholder="Nome do Produto" required>
+      <input type="number" name="valor" step="0.01" placeholder="Valor" required>
+      <input type="number" name="quantidade" placeholder="Quantidade" required>
+      <input type="date" name="data_aquisicao" required>
+      <button type="submit">Adicionar Produto</button>
+    </form>
+
+    <!-- resumo de estoque -->
+    <h3>Resumo do Estoque</h3>
+    <div id="resumo-estoque">
+      Total de Itens: 0 | Quantidade Total: 0 | Valor Total em Estoque: R$ 0,00
+    </div>
+
+    <!-- tabela -->
+    <table id="tabela-produtos">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço (R$)</th>
+          <th>Quantidade</th>
+          <th>Data</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- preenchido pelo servidor ou JS -->
+      </tbody>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
